@@ -34,7 +34,7 @@
                   }
                 },
                 {
-                  "size": 6602220,
+                  "size": 6786103,
                   "node": {
                     "name": "JavaScript"
                   }
@@ -88,7 +88,7 @@
                   }
                 },
                 {
-                  "size": 5289931,
+                  "size": 5863989,
                   "node": {
                     "name": "Kotlin"
                   }
@@ -136,54 +136,8 @@
       },
       "contributionsCollection": {
         "contributionCalendar": {
-          "totalContributions": 1571,
+          "totalContributions": 1603,
           "weeks": [
-            {
-              "contributionDays": [
-                {
-                  "date": "2025-11-23",
-                  "contributionCount": 0,
-                  "contributionLevel": "NONE",
-                  "weekday": 0
-                },
-                {
-                  "date": "2025-11-24",
-                  "contributionCount": 0,
-                  "contributionLevel": "NONE",
-                  "weekday": 1
-                },
-                {
-                  "date": "2025-11-25",
-                  "contributionCount": 0,
-                  "contributionLevel": "NONE",
-                  "weekday": 2
-                },
-                {
-                  "date": "2025-11-26",
-                  "contributionCount": 0,
-                  "contributionLevel": "NONE",
-                  "weekday": 3
-                },
-                {
-                  "date": "2025-11-27",
-                  "contributionCount": 0,
-                  "contributionLevel": "NONE",
-                  "weekday": 4
-                },
-                {
-                  "date": "2025-11-28",
-                  "contributionCount": 0,
-                  "contributionLevel": "NONE",
-                  "weekday": 5
-                },
-                {
-                  "date": "2025-11-29",
-                  "contributionCount": 0,
-                  "contributionLevel": "NONE",
-                  "weekday": 6
-                }
-              ]
-            },
             {
               "contributionDays": [
                 {
@@ -2558,21 +2512,31 @@
                 },
                 {
                   "date": "2026-11-26",
-                  "contributionCount": 2,
-                  "contributionLevel": "FIRST_QUARTILE",
+                  "contributionCount": 25,
+                  "contributionLevel": "FOURTH_QUARTILE",
                   "weekday": 4
                 },
                 {
                   "date": "2026-11-27",
-                  "contributionCount": 2,
-                  "contributionLevel": "FIRST_QUARTILE",
+                  "contributionCount": 10,
+                  "contributionLevel": "THIRD_QUARTILE",
                   "weekday": 5
                 },
                 {
                   "date": "2026-11-28",
-                  "contributionCount": 2,
-                  "contributionLevel": "FIRST_QUARTILE",
+                  "contributionCount": 3,
+                  "contributionLevel": "SECOND_QUARTILE",
                   "weekday": 6
+                }
+              ]
+            },
+            {
+              "contributionDays": [
+                {
+                  "date": "2026-11-29",
+                  "contributionCount": 0,
+                  "contributionLevel": "NONE",
+                  "weekday": 0
                 }
               ]
             }
